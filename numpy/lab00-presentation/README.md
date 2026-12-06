@@ -9,7 +9,8 @@ The lab includes the following tasks:
 - **Computing Monthly Averages** — Slide 18
 - **Performance Comparison** — Slide 19
 - **Weekly Sales Aggregation** — Slide 20
-- (slides from presentation: w3 - Python for Data   Analytics)
+
+(slides (17-20) from presentation: w3 - Python for Data   Analytics)
 - Practice creating and manipulating numerical data, calculating averages, comparing performance, and aggregating sales data using NumPy.
 
 ## Submission
